@@ -34,8 +34,8 @@ report.someday.sort=project+,entry+
 # Define a 'Waiting-for' list for tasks delegated to someone else.
 uda.who.type=string
 uda.who.label=Who
-report.awaiting.columns=id,entry.age,who,project,description
-report.awaiting.labels=ID,Age,Who,Project,Description
+report.awaiting.columns=id,entry.age,project,who,description
+report.awaiting.labels=ID,Age,Project,Who,Description
 report.awaiting.filter=status:pending +awaiting
 report.awaiting.sort=entry+
 
