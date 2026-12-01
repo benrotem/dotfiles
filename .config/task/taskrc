@@ -29,7 +29,7 @@ report.inbox.sort=entry+
 report.someday.columns=id,project,description
 report.someday.labels=ID,Project,Description
 report.someday.filter=status:pending +someday
-report.someday.sort=entry+
+report.someday.sort=project+,entry+
 
 # Define a 'Waiting-for' list for items delegated to someone else.
 uda.who.type=string
