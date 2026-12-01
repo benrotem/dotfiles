@@ -29,7 +29,7 @@ report.inbox.sort=entry+
 report.someday.columns=id,project,description
 report.someday.labels=ID,Project,Description
 report.someday.filter=status:pending +someday
-report.someday.sort=entry+
+report.someday.sort=project+,entry+
 
 # Define a 'Waiting-for' list for items delegated to someone else.
 uda.who.type=string
@@ -40,7 +40,8 @@ report.awaiting.filter=status:pending +awaiting
 report.awaiting.sort=entry+
 
 # Hide blocked tasks and custom lists in 'next' report.
-report.next.filter=+READY -in -someday -awaiting limit:page
+report.next.filter=+READY -in -someday -awaiting
+report.next.sort=due+,project+,entry+
 
 # Time estimate and brainpower attributes.
 # You can filter reports by these limiting criteria, alongside context tags.
