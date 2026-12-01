@@ -42,8 +42,12 @@ report.awaiting.sort=entry+
 # Set 'Ready' report as the default, for actionable tasks. Hide our custom lists.
 default.command=ready
 report.ready.description=Actionable tasks
-report.next.filter=+READY -in -someday -awaiting
-report.next.sort=due+,project+,entry+
+report.ready.filter=+READY -in -someday -awaiting
+
+# Sort by due date first, then project, then age.
+# We do not sort by taskwarrior's urgency calculation,
+# allow the user to intuitively decide which tasks are most urgent.
+report.ready.sort=due+,project+,entry+
 
 # Time estimate and brainpower attributes.
 # You can filter reports by these limiting criteria, alongside context tags.
